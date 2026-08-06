@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sudip Adhikari — UI designer, 3D modeling, character rigging and animation." />
+  <title>Sudip Adhikari | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&family=Unbounded:wght@500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a href="#top" class="logo" aria-label="Sudip Adhikari home">
+        <span class="logo-mark">SA</span>
+        <span class="logo-text">Sudip Adhikari</span>
+      </a>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#hobbies">Hobbies</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <p class="hero-eyebrow">Portfolio · Bachelor's in progress</p>
+          <h1 id="hero-heading">
+            Sudip<br />
+            <span class="hero-accent">Adhikari</span>
+          </h1>
+          <p class="hero-lead">
+            UI designer and 3D artist—interfaces, models, rigs, and motion with intent.
+          </p>
+          <div class="hero-actions">
+            <a href="#skills" class="btn btn-primary">My skills</a>
+            <a href="tel:9745320509" class="btn btn-ghost">Call me</a>
+          </div>
+        </div>
+        <div class="hero-photo-wrap">
+          <div class="hero-photo-frame">
+            <img
+              src="sudip.jpeg"
+              alt="Portrait of Sudip Adhikari"
+              class="hero-photo"
+              width="480"
+              height="560"
+              onerror="this.onerror=null;this.src='../../sudip.jpeg';"
+            />
+          </div>
+          <span class="photo-tag">Designer · 3D · Motion</span>
+        </div>
+      </div>
+      <div class="hero-scroll">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <section class="section about" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-label">About</div>
+        <div class="about-grid">
+          <h2 id="about-heading" class="section-title">Design, dimension, and movement</h2>
+          <div class="about-body">
+            <p>
+              I'm <strong>Sudip Adhikari</strong>, pursuing my bachelor's while building skills in UI design and 3D—from modeling to character rigging and animation.
+            </p>
+            <p>
+              I like work that looks sharp on screen and holds up in 3D: clear layouts, solid assets, and characters that move believably.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-label">Skills</div>
+        <h2 id="skills-heading" class="section-title">What I do</h2>
+        <div class="skills-grid">
+          <article class="skill-card">
+            <span class="skill-num">01</span>
+            <h3>UI Designer</h3>
+            <p>Interfaces with strong layout, typography, and visual hierarchy—built for clarity and usability.</p>
+          </article>
+          <article class="skill-card">
+            <span class="skill-num">02</span>
+            <h3>3D Modeling</h3>
+            <p>Models and assets for characters, props, and scenes—clean topology and presentation-ready results.</p>
+          </article>
+          <article class="skill-card">
+            <span class="skill-num">03</span>
+            <h3>Character Rigging</h3>
+            <p>Rigs that deform well and are ready for animation—bones, controls, and workable setups.</p>
+          </article>
+          <article class="skill-card">
+            <span class="skill-num">04</span>
+            <h3>Animation</h3>
+            <p>Motion with timing and personality—bringing rigged characters and scenes to life.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section hobbies" id="hobbies" aria-labelledby="hobbies-heading">
+      <div class="container">
+        <div class="section-label">Hobbies</div>
+        <h2 id="hobbies-heading" class="section-title">Off the clock</h2>
+        <ul class="hobby-list">
+          <li class="hobby-pill">
+            <span class="hobby-icon" aria-hidden="true">&#9790;</span>
+            Sleeping
+          </li>
+          <li class="hobby-pill">
+            <span class="hobby-icon" aria-hidden="true">&#127859;</span>
+            Cooking
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact" aria-labelledby="contact-heading">
+      <div class="container contact-grid">
+        <div>
+          <div class="section-label">Contact</div>
+          <h2 id="contact-heading" class="section-title">Let's talk</h2>
+          <p class="contact-text">
+            Business inquiries on WhatsApp, or find me on Discord—use my username <strong>magic_muff1n</strong> (display name: Magician).
+          </p>
+        </div>
+        <div class="contact-actions">
+          <a href="tel:9745320509" class="contact-link">
+            <span class="contact-link-label">Phone</span>
+            <span class="contact-link-value">9745320509</span>
+          </a>
+          <a
+            href="https://wa.me/9779745320509?text=Hi%20Sudip%2C%20I%27d%20like%20to%20discuss%20a%20business%20inquiry."
+            class="contact-link contact-link--whatsapp"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span class="contact-link-label">WhatsApp Business</span>
+            <span class="contact-link-value">Chat on WhatsApp</span>
+            <span class="contact-link-sub">9745320509 · pre-filled business message</span>
+          </a>
+          <a href="https://discord.com/app" class="contact-link contact-link--discord" id="discord-link" target="_blank" rel="noopener noreferrer">
+            <span class="contact-link-label">Discord</span>
+            <span class="contact-link-value">Magician</span>
+            <span class="contact-link-sub">Username: magic_muff1n</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Sudip Adhikari. All rights reserved.</p>
+      <a href="#top" class="back-top">Back to top</a>
+    </div>
+  </footer>
+
+  <p class="contact-toast" id="contact-toast" role="status" aria-live="polite" hidden></p>
+
+  <script src="script.js"></script>
+</body>
+</html>
